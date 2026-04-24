@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Iniciar Sessão</h2>
+      <form id="formLogin">
+        <div class="grupo-input">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="Introduza o seu email" />
+          <span class="erro" id="erroEmail"></span>
+        </div>
+
+        <div class="grupo-input">
+          <label for="password">Palavra-passe</label>
+          <input
+            type="password"
+            id="password"
+            placeholder="Introduza a sua palavra-passe"
+          />
+          <span class="erro" id="erroPassword"></span>
+        </div>
+
+        <button type="submit" class="botao">Entrar</button>
+      </form>
+      <p class="rodape">© 2026 Sistema</p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
